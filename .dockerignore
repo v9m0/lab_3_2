@@ -1,0 +1,7 @@
+*
+!CMakeLists.txt
+!Dockerfile
+!main.cpp
+!parity_order.cpp
+!parity_order.hpp
+!input_one_array.txt

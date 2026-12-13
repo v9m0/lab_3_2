@@ -15,7 +15,7 @@ docker run --rm --platform linux/amd64 lab32
 
 ## Сборка без Docker
 
-Понадобятся CMake 3.16 или новее и компилятор C++17 для x86-64.
+
 
 **Linux:**
 
